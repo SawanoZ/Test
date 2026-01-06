@@ -7,4 +7,4 @@ Players.PlayerAdded:Connect(function(player)
     warn("Hi",player)
 end)
 
-
+warn("First Step")
